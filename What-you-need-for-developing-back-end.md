@@ -5,7 +5,7 @@ https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html
 https://spring.io/tools  
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/9d60db27-6c76-447b-a425-14858a22bb44)
 
-3. STS4起動
+3. STS4起動  
 ./SpringToolSuite4 -clean  
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/12870302-e9b6-41bd-9259-4db88450eff4)
 
