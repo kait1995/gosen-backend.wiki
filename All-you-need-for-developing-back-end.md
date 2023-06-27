@@ -1,53 +1,49 @@
-1. JDK 17  
+
+## 1. 必要なツール一覧
+
+・JDK 17  
 https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html
 
-2. Spring Tools  
+・Spring Tool Suite (STS)  
 https://spring.io/tools  
-![image](https://github.com/kait1995/gosen-backend/assets/136952326/9d60db27-6c76-447b-a425-14858a22bb44)
 
-3. STS4起動  
+## 2. インストール方法および設定方法  
+### 2.1 JDKのインストール方法  
+https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/windows-7-install.html
+
+### 2.2 STS起動方法  
+ダウンロードした「Spring Tools 4 for Eclipse」を展開します。  
+その中に「SpringToolSuite4」があるので、下記の方法で起動してください。
+1. ダブルクリック  
+2. ファイルのある階層でコマンドを実行して起動  
 `./SpringToolSuite4 -clean`  
-![image](https://github.com/kait1995/gosen-backend/assets/136952326/12870302-e9b6-41bd-9259-4db88450eff4)
 
+### 2.3 STSにJDKを設定する方法  
+下記のリンクも参考にしてください。  
+https://www.baeldung.com/maven-eclipse-jdk-configuration#jdk-configuration
 
-4. Eclipse Enterprise Java and Web Developer Toolsをインストール  
-Help > EclipseMarketplace   
-![image](https://github.com/kait1995/gosen-backend/assets/136952326/28bbd644-4c33-4dbe-96ad-3981089c7a09)  
-
-5. JDKを設定  
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/a3c3074e-418b-48b1-9bed-30c3b0cd5693)
-
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/762ac76c-34f6-4c7e-9389-13387f0325fe)
 
-6. Lombok のインストール   
-「ダウンロードしてインストール」か「mavenを使う」方法を選べます。
 
-・ダウンロードしてインストール
-https://projectlombok.org/downloads/lombok-1.18.16.jar  
-ダウンロードしたらダブルクリックで起動。  
-![image](https://github.com/kait1995/gosen-backend/assets/136952326/fc17c193-4509-4b51-963e-10285855109e)  
-specify locationをクリックしてSTSを展開したフォルダを選択してOK  
-![image](https://github.com/kait1995/gosen-backend/assets/136952326/3f4efa84-4ceb-4cea-bc0d-a3fbed4a304d)  
-
-・mavenを使う  
-pom.xmlファイルに下記を追加する。  
-```
-<dependency>
-	<groupId>org.projectlombok</groupId>
-	<artifactId>lombok</artifactId>
-	<version>1.18.28</version>
-	<scope>provided</scope>
-</dependency>
-```
-![image](https://github.com/kait1995/gosen-backend/assets/136952326/439d8659-496e-4348-8983-954c077bd9dd)
-
-追記したら、maven updateを実行。  
-プロジェクトを右クリック->maven->update project
+### 2.4 Spring Bootアプリケーションの起動方法  
+左領域にある「〜Application.java」を右クリックします。  
+その後、「Run As」->「Spring Boot App」の順番でクリックすることで起動できます。    
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/23b5eaa8-2665-4634-be27-04e926991833)
 
 
-7. H2 console  
-application.propertiesに下記を追加する。
-```
-spring.jpa.show-sql=true  
-spring.datasource.url=jdbc:h2:mem:testdb  
-```
+### 2.5 Gitを使用したプロジェクトのインポート  
+まず、下記の順番でクリックしてください。Viewが表示されます。  
+Window -> Show View -> Other... -> Git -> Git Staging   
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/d0b56e95-464e-4d0b-9974-3f845bdaf838)
+
+次に、左領域の「Package Explorer」で右クリックしてください。  
+下記の手順のとおりに進めてください。  
+import... -> Git -> Projects from Git  
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/bb7e136e-c146-4ba0-8de5-0b2f9825bdf2)
+
+次に、Clone URIをクリックしてください。  
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/0db53a1f-234e-4cc7-9242-f3738fc3e161)
+
+必要な項目を全て埋めるとクローンできます。  
+
