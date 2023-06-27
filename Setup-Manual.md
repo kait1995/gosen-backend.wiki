@@ -72,5 +72,5 @@ http://localhost:8080/h2-console/login.jsp
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/c43b25f9-9da4-4849-aaa1-df249619b0d6)
 
 
-spring.datasource.urlの設定は下記のファイルに記載されている。  
+「JDBC URL」は、下記階層のspring.datasource.urlに記載されている。  
 ```/gosen-backend/src/main/resources/application.properties```
