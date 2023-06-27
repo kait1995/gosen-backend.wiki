@@ -40,13 +40,33 @@ import... -> Git -> Projects from Git
 
 必要な項目を全て埋めるとクローンできます。  
 
-### 2.5 Spring Bootアプリケーションの起動方法  
+### 2.5 Lombokを設定  
+Maven Dependenciesを開く。  
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/750136f2-2ac4-44d8-9118-90c77a230395)
+
+Lombokが見つかる。  
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/1da10e31-7aa7-48be-9ff1-a5f8fb788fa5)
+
+lombokがある階層に移動して、下記のコマンドを実行する。  
+```
+cd ~/.m2/repository/org/projectlombok/lombok/1.18.28
+java -jar ./lombok-1.18.28.jar
+```
+
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/16353918-8fc4-4362-aa98-8508324e9853)
+
+「specify location」でSTSの場所を指定する。
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/0c1333d0-e941-4bfb-83b1-5120f2a2f680)
+
+最後に、「Install / Update」を実行。  
+ 
+### 2.6 Spring Bootアプリケーションの起動方法  
 左領域の「Package Explorer」にある「〜Application.java」を右クリックします。  
 その後、「Run As」->「Spring Boot App」の順番でクリックすることで起動できます。    
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/23b5eaa8-2665-4634-be27-04e926991833)
 
 ## 3. H2 Consoleの開き方  
-ブラウザで書きを開く。  
+ブラウザで下記を開く。  
 http://localhost:8080/h2-console/login.jsp
 
 spring.datasource.urlの設定は下記のファイルに記載されている。  
