@@ -25,14 +25,7 @@ https://www.baeldung.com/maven-eclipse-jdk-configuration#jdk-configuration
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/a3c3074e-418b-48b1-9bed-30c3b0cd5693)
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/762ac76c-34f6-4c7e-9389-13387f0325fe)
 
-
-### 2.4 Spring Bootアプリケーションの起動方法  
-左領域にある「〜Application.java」を右クリックします。  
-その後、「Run As」->「Spring Boot App」の順番でクリックすることで起動できます。    
-![image](https://github.com/kait1995/gosen-backend/assets/25243356/23b5eaa8-2665-4634-be27-04e926991833)
-
-
-### 2.5 Gitを使用した作業の準備とプロジェクトのインポート 
+### 2.4 Gitを使用した作業の準備とプロジェクトのインポート 
 まず、下記の順番でクリックしてください。Viewが表示されます。  
 Window -> Show View -> Other... -> Git -> Git Staging   
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/d0b56e95-464e-4d0b-9974-3f845bdaf838)
@@ -47,3 +40,7 @@ import... -> Git -> Projects from Git
 
 必要な項目を全て埋めるとクローンできます。  
 
+### 2.5 Spring Bootアプリケーションの起動方法  
+左領域の「Package Explorer」にある「〜Application.java」を右クリックします。  
+その後、「Run As」->「Spring Boot App」の順番でクリックすることで起動できます。    
+![image](https://github.com/kait1995/gosen-backend/assets/25243356/23b5eaa8-2665-4634-be27-04e926991833)
