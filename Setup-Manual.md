@@ -55,7 +55,7 @@ java -jar ./lombok-1.18.28.jar
 
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/16353918-8fc4-4362-aa98-8508324e9853)
 
-「specify location」でSTSの場所を指定する。
+「specify location」でSTSの場所を指定する。  
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/0c1333d0-e941-4bfb-83b1-5120f2a2f680)
 
 最後に、「Install / Update」を実行。  
