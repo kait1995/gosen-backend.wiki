@@ -45,7 +45,7 @@ import... -> Git -> Projects from Git
 その後、「Run As」->「Spring Boot App」の順番でクリックすることで起動できます。    
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/23b5eaa8-2665-4634-be27-04e926991833)
 
-### H2 Consoleの開き方  
+## 3. H2 Consoleの開き方  
 ブラウザで書きを開く。  
 http://localhost:8080/h2-console/login.jsp
 
