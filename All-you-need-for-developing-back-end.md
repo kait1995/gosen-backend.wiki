@@ -32,7 +32,7 @@ https://www.baeldung.com/maven-eclipse-jdk-configuration#jdk-configuration
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/23b5eaa8-2665-4634-be27-04e926991833)
 
 
-### 2.5 Gitを使用したプロジェクトのインポート  
+### 2.5 Gitを使用した作業の準備とプロジェクトのインポート 
 まず、下記の順番でクリックしてください。Viewが表示されます。  
 Window -> Show View -> Other... -> Git -> Git Staging   
 ![image](https://github.com/kait1995/gosen-backend/assets/25243356/d0b56e95-464e-4d0b-9974-3f845bdaf838)
