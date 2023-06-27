@@ -19,8 +19,10 @@ Help > EclipseMarketplace
 
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/762ac76c-34f6-4c7e-9389-13387f0325fe)
 
-6. Lombok のインストール 
-・ダウンロードしてインストール 
+6. Lombok のインストール   
+「ダウンロードしてインストール」か「mavenを使う」方法を選べます。
+
+・ダウンロードしてインストール
 https://projectlombok.org/downloads/lombok-1.18.16.jar  
 ダウンロードしたらダブルクリックで起動。  
 ![image](https://github.com/kait1995/gosen-backend/assets/136952326/fc17c193-4509-4b51-963e-10285855109e)  
